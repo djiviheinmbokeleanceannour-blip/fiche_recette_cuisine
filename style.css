@@ -1,0 +1,74 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color:rgb(240, 228, 211);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+    color: rgb(142, 138, 138);
+    line-height: 2em;
+    margin-bottom: 100px;
+}
+.conteneur{
+    width: 450px;
+    min-height: 100vh;
+    background-color: white;
+    border-radius: 15px;
+    padding-left: 25px;
+    padding-right: 25px;
+}
+.image{
+    width: 400px;
+    height:250px;
+    margin-top: 30px;
+    border-radius: 15px;
+    background-size: cover;
+    margin-bottom: 25px;
+}
+.Preparation{
+    width: 400px;
+    height: 150px;
+    background-color: rgba(246, 170, 183, 0.11);
+    margin-bottom: 25px;
+    margin-top: 25px;
+    border-radius: 15px;
+    line-height: 2em;
+    padding-left: 10px;
+}
+#pr{
+    margin-bottom: 5px;
+    color:rgb(238, 99, 122);
+}
+h2, #couleur{
+    color:rgb(146, 80, 80);
+    margin-bottom: 20px;
+}
+hr{
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+table{
+    margin-top:20px;
+    margin-bottom: 20px;
+    width: 90%;
+}
+h1{
+    margin-bottom: 20px;
+}
+li::marker{
+    color:rgb(146, 80, 80);
+}
+ul, ol {
+    padding-left: 20px; 
+}
+td{
+    width: 100%;
+    border-bottom: 1px solid #eeeeee;
+}
+    tr:last-child td {
+    border-bottom: none;
+}
